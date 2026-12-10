@@ -1,0 +1,7 @@
+# Tested with Python 3.12 on Linux. Windows 10/11 x64 wheels exist for all of these.
+numpy==2.5.5
+scipy==1.18.1
+pillow==13.0.0
+opencv-python-headless==5.1.0.95
+OpenEXR==3.5.5
+PySide6-Essentials==6.12.1

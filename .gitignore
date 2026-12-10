@@ -1,0 +1,13 @@
+# Python environment and caches
+.venv/
+__pycache__/
+*.pyc
+
+# Example keyframes, renders and previews (kept out of the repository)
+test/
+out/
+*_preview.gif
+
+# Personal session files
+*.fmsession
+*.tmp
