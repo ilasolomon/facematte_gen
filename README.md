@@ -62,3 +62,7 @@ options.
 Large shapes that don't overlap between two keyframes melt (one shrinks while
 the other grows) instead of moving. Adding a keyframe in between helps most.
 Shape smoothing and speck cleanup tidy up what is left.
+
+## License
+
+[MIT](LICENSE)
